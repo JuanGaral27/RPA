@@ -1,0 +1,15 @@
+📊 *REPORTE DE VENTAS - RPA*
+
+✅ El análisis ha sido completado exitosamente.
+
+📁 *Para ver el reporte completo:*
+1. Copia este enlace: 
+`file:///C:\Users\jdgar\Documents\Documentos\IA\proyecto3\outputs\reportes\reporte_ventas_20260413_005741.html`
+
+2. Pega el enlace en tu navegador web (Chrome, Edge, etc.)
+
+3. También puedes ver las imágenes en la carpeta:
+`outputs/graficos/`
+
+🤖 Reporte generado automáticamente por RPA
+📅 13/04/2026 00:57:41

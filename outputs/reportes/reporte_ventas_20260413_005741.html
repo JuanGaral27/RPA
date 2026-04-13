@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Ventas - RPA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .header p {
+            opacity: 0.9;
+        }
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+        }
+        .metric-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .metric-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+        }
+        .metric-card .value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #333;
+        }
+        .metric-card .currency {
+            font-size: 0.6em;
+            color: #666;
+        }
+        .charts {
+            padding: 30px;
+        }
+        .chart-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .chart-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .chart-card h3 {
+            background: #f8f9fa;
+            padding: 15px;
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+        }
+        .chart-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 0.8em;
+        }
+        .copy-link {
+            background: #28a745;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+            font-size: 1em;
+        }
+        .copy-link:hover {
+            background: #218838;
+        }
+        .link-box {
+            background: #e9ecef;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            word-break: break-all;
+            font-family: monospace;
+        }
+        .error-img {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #f5c6cb;
+        }
+        @media (max-width: 768px) {
+            .chart-grid {
+                grid-template-columns: 1fr;
+            }
+            .metric-card .value {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 REPORTE DE VENTAS - RPA</h1>
+            <p>Generado automáticamente por Robotic Process Automation</p>
+            <p>Fecha: 13/04/2026 00:57:41</p>
+        </div>
+        
+        <div class="metrics">
+            <div class="metric-card">
+                <h3>💰 Ventas sin IGV</h3>
+                <div class="value">S/ 412,933,546.00</div>
+            </div>
+            <div class="metric-card">
+                <h3>💵 Ventas con IGV</h3>
+                <div class="value">S/ 487,261,584.28</div>
+            </div>
+            <div class="metric-card">
+                <h3>👥 Clientes Únicos</h3>
+                <div class="value">14,140</div>
+            </div>
+            <div class="metric-card">
+                <h3>📦 Total Ventas</h3>
+                <div class="value">14,202</div>
+            </div>
+        </div>
+        
+        <div class="charts">
+            <h2 style="text-align: center; color: #667eea;">📈 Visualizaciones</h2>
+            <div class="chart-grid">
+                <div class="chart-card">
+                    <h3>🏢 Ventas por Sede</h3>
+                    <img src="imagenes/ventas.png" alt="Ventas por sede" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23f8d7da%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20text-anchor%3D%22middle%22%20fill%3D%22%23721c24%22%3EImagen%20no%20disponible%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                </div>
+                <div class="chart-card">
+                    <h3>🚗 Top 5 Modelos</h3>
+                    <img src="imagenes/modelos.png" alt="Top 5 modelos" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23f8d7da%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20text-anchor%3D%22middle%22%20fill%3D%22%23721c24%22%3EImagen%20no%20disponible%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                </div>
+                <div class="chart-card">
+                    <h3>📢 Canales con más Ventas</h3>
+                    <img src="imagenes/canales.png" alt="Canales de venta" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23f8d7da%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20text-anchor%3D%22middle%22%20fill%3D%22%23721c24%22%3EImagen%20no%20disponible%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                </div>
+                <div class="chart-card">
+                    <h3>👥 Segmento de Clientes</h3>
+                    <img src="imagenes/segmento.png" alt="Segmento de clientes" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23f8d7da%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20text-anchor%3D%22middle%22%20fill%3D%22%23721c24%22%3EImagen%20no%20disponible%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                </div>
+                <div class="chart-card">
+                    <h3>📊 Dashboard Resumen</h3>
+                    <img src="imagenes/dashboard.png" alt="Dashboard" onerror="this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20200%22%3E%3Crect%20width%3D%22400%22%20height%3D%22200%22%20fill%3D%22%23f8d7da%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20text-anchor%3D%22middle%22%20fill%3D%22%23721c24%22%3EImagen%20no%20disponible%3C%2Ftext%3E%3C%2Fsvg%3E'">
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>🤖 Reporte generado automáticamente por RPA con Python</p>
+            <p>Universidad Rafael Urdaneta - Inteligencia Artificial</p>
+            <p>Autor: Eli Mora</p>
+        </div>
+    </div>
+    
+    <div style="text-align: center; margin: 20px;">
+        <button class="copy-link" onclick="copyToClipboard()">📋 Copiar enlace para WhatsApp</button>
+        <div id="linkBox" class="link-box" style="max-width: 600px; margin: 10px auto;">
+            file:///C:\Users\jdgar\Documents\Documentos\IA\proyecto3\outputs\reportes\reporte_ventas_20260413_005741.html
+        </div>
+    </div>
+    
+    <script>
+        function copyToClipboard() {
+            const linkBox = document.getElementById('linkBox');
+            const text = linkBox.innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                alert('✅ Enlace copiado al portapapeles\n\nAhora pégalo en WhatsApp');
+            });
+        }
+    </script>
+</body>
+</html>
